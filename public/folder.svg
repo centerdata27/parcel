@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="138" viewBox="0 0 186 138" fill="none">
+  <defs>
+    <linearGradient id="back" x1="30" y1="22" x2="86" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5b9ffc"/><stop offset=".52" stop-color="#2274f5"/><stop offset="1" stop-color="#0947d6"/>
+    </linearGradient>
+    <linearGradient id="front" x1="84" y1="51" x2="93" y2="121" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8cc5ff"/><stop offset=".42" stop-color="#579bff"/><stop offset="1" stop-color="#2267f7"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="95" y1="54" x2="99" y2="117" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c9e7ff"/><stop offset=".5" stop-color="#69a6ff"/><stop offset="1" stop-color="#185ae4"/>
+    </linearGradient>
+    <linearGradient id="paper" x1=".4" y1="0" x2=".45" y2="1">
+      <stop stop-color="white"/><stop offset="1" stop-color="#dceaff"/>
+    </linearGradient>
+    <linearGradient id="sky" x1=".15" y1="0" x2=".7" y2="1">
+      <stop stop-color="#c9e7ff"/><stop offset="1" stop-color="#77b1fd"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-150%" width="200%" height="400%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="paperShadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="1" dy="3" stdDeviation="3" flood-color="#203e92" flood-opacity=".22"/></filter>
+    <path id="spark" d="M0-8Q.8-1 7 0 .7 1 0 8-.9 1-7 0-.7-.8 0-8Z"/>
+  </defs>
+  <ellipse cx="93" cy="121" rx="51" ry="5" fill="#144ac6" opacity=".22" filter="url(#blur)"/>
+  <g transform="rotate(-5 93 76)">
+    <path d="M34 43Q34 32 45 32H69Q74 32 78 37L83 42H140Q151 42 151 53V109Q151 119 140 119H46Q34 119 34 106Z" fill="url(#back)"/>
+    <path d="M35 44Q35 33 45 33H69Q74 33 78 38L83 43H140" stroke="#83baff" stroke-width="1.5"/>
+    <g transform="rotate(-10 82 66)" filter="url(#paperShadow)">
+      <rect x="53" y="15" width="62" height="77" rx="6" fill="url(#paper)" stroke="#d9e7ff"/>
+      <path d="M64 28H87M64 36H102M64 44H94M64 52H89" stroke="#b1ccf9" stroke-linecap="round" stroke-width="3.5"/>
+    </g>
+    <g transform="rotate(17 113 52)" filter="url(#paperShadow)">
+      <rect x="86" y="20" width="56" height="66" rx="6" fill="white" stroke="#d9e7ff"/>
+      <rect x="91" y="25" width="46" height="45" rx="3" fill="url(#sky)"/>
+      <circle cx="124" cy="34" r="5" fill="#fffce8"/>
+      <path d="M91 52 101 37Q102 36 104 38L118 51 126 43Q127 42 128 43L137 50V65H91Z" fill="#6da5ef"/>
+      <path d="M91 61 113 43Q115 41 117 43L137 60V68H91Z" fill="#397afd"/>
+    </g>
+    <path d="M32 64Q31 55 40 55H80Q84 55 88 59L92 62Q95 65 101 65H148Q156 65 155 74L151 109Q150 120 139 120H47Q36 120 35 109Z" fill="#1650da"/>
+    <path d="M31 64Q30 54 40 54H80Q84 54 88 58L92 61Q95 64 101 64H148Q157 64 156 74L151 108Q150 118 139 118H47Q36 118 35 108Z" fill="url(#front)" stroke="url(#rim)" stroke-width="1.7"/>
+    <path d="M33 61Q34 55 40 55H80Q84 55 88 59L92 62Q95 65 101 65H148Q153 65 155 70" stroke="white" stroke-opacity=".48" stroke-width="1.5"/>
+    <path d="M93 103V77M82 88 93 77 104 88" stroke="#295ddb" stroke-width="7" opacity=".35" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M93 101V76M82 87 93 76 104 87" stroke="white" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <use href="#spark" fill="#518ffb" transform="translate(20 45) scale(1.1)"/>
+  <use href="#spark" fill="#559afe" transform="translate(168 28) scale(.95)"/>
+  <use href="#spark" fill="#95bdff" transform="translate(159 15) scale(.53)"/>
+  <use href="#spark" fill="#9cc6ff" transform="translate(170 88) scale(.62)"/>
+  <circle cx="16" cy="77" r="2.1" fill="#b0d2ff"/>
+</svg>
